@@ -13,4 +13,5 @@ nginx:1.30.5
 #jdk:21
 #apache/rocketmq:5.4.0
 #rabbitmq:3.13-management
-apache/activemq-classic:6.2.0
+#apache/activemq-classic:6.2.0
+postgres:16
